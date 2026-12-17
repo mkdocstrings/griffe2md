@@ -386,7 +386,7 @@ def do_filter_objects(
 @lru_cache(maxsize=1)
 def _get_black_formatter() -> Callable[[str, int], str]:
     try:
-        from black import InvalidInput, Mode, format_str  # noqa: PLC0415  # ty: ignore[unresolved-import]
+        from black import InvalidInput, Mode, format_str  # noqa: PLC0415  # ty: ignore[import-not-found]
     except ModuleNotFoundError:
         _logger.info("Formatting signatures requires Black to be installed.")
         return lambda text, _: text
@@ -415,7 +415,7 @@ def from_private_package(obj: Object | Alias) -> bool:
     if not obj.is_alias:
         return False
     try:
-        return obj.target.package.name == f"_{obj.parent.package.name}"  # ty: ignore[unresolved-attribute]
+        return obj.target.package.name == f"_{obj.parent.package.name}"  # ty: ignore[missing-union-attribute]
     except (AliasResolutionError, CyclicAliasError):
         return False
 
