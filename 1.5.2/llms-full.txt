@@ -1,0 +1,1424 @@
+# griffe2md
+
+> Output API docs to Markdown using Griffe.
+
+# Usage
+
+# griffe2md
+
+[![ci](<https://github.com/mkdocstrings/griffe2md/workflows/ci/badge.svg>)](<https://github.com/mkdocstrings/griffe2md/actions?query=workflow%3Aci>) [![documentation](<https://img.shields.io/badge/docs-zensical-FF9100.svg?style=flat>)](<https://mkdocstrings.github.io/griffe2md/>) [![pypi version](<https://img.shields.io/pypi/v/griffe2md.svg>)](<https://pypi.org/project/griffe2md/>)
+
+Output API docs to Markdown using Griffe.
+
+## Installation
+
+```
+pip install griffe2md
+```
+
+With [`uv`](<https://docs.astral.sh/uv/>):
+
+```
+uv tool install griffe2md
+```
+
+## Usage
+
+Simply call `griffe2md` with a package name, or the path to a package folder:
+
+```
+griffe2md markdown
+griffe2md path/to/my/src/package
+```
+
+Use the `-o`, `--output` option to write to a file instead of standard output:
+
+```
+griffe2md markdown -o markdown.md
+```
+
+`griffe2md` can be configured in either `pyproject.toml` or a `griffe2md.toml` file. The latter can be placed in a `.config` or `config` directory in the project root.
+
+`griffe2md.toml` file is structured as a simple key-value dictionary, e.g.:
+
+```
+docstring_style = "sphinx"
+```
+
+If you configure it in `pyproject.toml`, the configuration should go under the `tool.griffe2md` key:
+
+```
+[tool.griffe2md]
+docstring_style = "sphinx"
+```
+
+See [the documentation](<https://mkdocstrings.github.io/griffe2md/reference/api/#griffe2md.ConfigDict>) for reference.
+
+## Sponsors
+
+**Bronze sponsors**
+
+[![Nixtla](<https://www.nixtla.io/img/logo/full-black.svg>)](<https://www.nixtla.io/>)
+
+---
+
+[![tiangolo](<https://avatars.githubusercontent.com/u/1326112?u=cb5d06e73a9e1998141b1641aa88e443c6717651&v=4>)](<https://github.com/tiangolo>) [![kolenaIO](<https://avatars.githubusercontent.com/u/77010818?v=4>)](<https://github.com/kolenaIO>) [![rstudio-sponsorship](<https://avatars.githubusercontent.com/u/58949051?u=0c471515dd18111be30dfb7669ed5e778970959b&v=4>)](<https://github.com/rstudio-sponsorship>) [![BenHammersley](<https://avatars.githubusercontent.com/u/99436?u=4499a7b507541045222ee28ae122dbe3c8d08ab5&v=4>)](<https://github.com/BenHammersley>) [![samuelcolvin](<https://avatars.githubusercontent.com/u/4039449?u=42eb3b833047c8c4b4f647a031eaef148c16d93f&v=4>)](<https://github.com/samuelcolvin>) [![machow](<https://avatars.githubusercontent.com/u/2574498?u=c41e3d2f758a05102d8075e38d67b9c17d4189d7&v=4>)](<https://github.com/machow>) [![analog-cbarber](<https://avatars.githubusercontent.com/u/7408243?u=fe0e7bf2882d1c9c901a341c2502e1518466527a&v=4>)](<https://github.com/analog-cbarber>) [![trevorWieland](<https://avatars.githubusercontent.com/u/28811461?u=74cc0e3756c1d4e3d66b5c396e1d131ea8a10472&v=4>)](<https://github.com/trevorWieland>) [![femtomc](<https://avatars.githubusercontent.com/u/34410036?u=f13a71daf2a9f0d2da189beaa94250daa629e2d8&v=4>)](<https://github.com/femtomc>) [![butterlyn](<https://avatars.githubusercontent.com/u/53323535?v=4>)](<https://github.com/butterlyn>) [![livingbio](<https://avatars.githubusercontent.com/u/10329983?v=4>)](<https://github.com/livingbio>) [![NemetschekAllplan](<https://avatars.githubusercontent.com/u/912034?v=4>)](<https://github.com/NemetschekAllplan>) [![15r10nk](<https://avatars.githubusercontent.com/u/44680962?u=f04826446ff165742efa81e314bd03bf1724d50e&v=4>)](<https://github.com/15r10nk>) [![rodolphebarbanneau](<https://avatars.githubusercontent.com/u/46493454?u=6c405452a40c231cdf0b68e97544e07ee956a733&v=4>)](<https://github.com/rodolphebarbanneau>) [![RapidataAI](<https://avatars.githubusercontent.com/u/104209891?v=4>)](<https://github.com/RapidataAI>) [![theSymbolSyndicate](<https://avatars.githubusercontent.com/u/111542255?v=4>)](<https://github.com/theSymbolSyndicate>) [![cmarqu](<https://avatars.githubusercontent.com/u/360986?v=4>)](<https://github.com/cmarqu>) [![ChargeStorm](<https://avatars.githubusercontent.com/u/26000165?v=4>)](<https://github.com/ChargeStorm>) [![charmed-kubernetes](<https://github.com/charmed-kubernetes.png>)](<https://github.com/charmed-kubernetes>) [![canonical](<https://github.com/canonical.png>)](<https://github.com/canonical>) [![roboflow](<https://avatars.githubusercontent.com/u/53104118?v=4>)](<https://github.com/roboflow>) [![Cusp-AI](<https://avatars.githubusercontent.com/u/178170649?v=4>)](<https://github.com/Cusp-AI>) [![ofek](<https://avatars.githubusercontent.com/u/9677399?u=386c330f212ce467ce7119d9615c75d0e9b9f1ce&v=4>)](<https://github.com/ofek>) [![activeloopai](<https://avatars.githubusercontent.com/u/34816118?v=4>)](<https://github.com/activeloopai>) [![MarcoGorelli](<https://avatars.githubusercontent.com/u/33491632?u=7de3a749cac76a60baca9777baf71d043a4f884d&v=4>)](<https://github.com/MarcoGorelli>) [![ssbarnea](<https://avatars.githubusercontent.com/u/102495?u=c7bd9ddf127785286fc939dd18cb02db0a453bce&v=4>)](<https://github.com/ssbarnea>) [![ramnes](<https://avatars.githubusercontent.com/u/835072?u=3fca03c3ba0051e2eb652b1def2188a94d1e1dc2&v=4>)](<https://github.com/ramnes>) [![getsentry](<https://github.com/getsentry.png>)](<https://github.com/getsentry>) [![tlambert03](<https://avatars.githubusercontent.com/u/1609449?u=922abf0524b47739b37095e553c99488814b05db&v=4>)](<https://github.com/tlambert03>) [![EricJayHartman](<https://avatars.githubusercontent.com/u/9259499?u=7e58cc7ec0cd3e85b27aec33656aa0f6612706dd&v=4>)](<https://github.com/EricJayHartman>) [![square](<https://github.com/square.png>)](<https://github.com/square>) [![blakeNaccarato](<https://avatars.githubusercontent.com/u/20692450?u=bb919218be30cfa994514f4cf39bb2f7cf952df4&v=4>)](<https://github.com/blakeNaccarato>) [![block](<https://github.com/block.png>)](<https://github.com/block>) [![doublegate](<https://github.com/doublegate.png>)](<https://github.com/doublegate>) [![tiendil](<https://github.com/tiendil.png>)](<https://github.com/tiendil>) [![bsoyka](<https://github.com/bsoyka.png>)](<https://github.com/bsoyka>)
+
+And 4 more private sponsors.
+
+### Past sponsors
+
+[![pydantic](<https://avatars.githubusercontent.com/u/110818415?v=4>)](<https://github.com/pydantic>) [![Quansight-Labs](<https://avatars.githubusercontent.com/u/42948208?v=4>)](<https://github.com/Quansight-Labs>) [![squidfunk](<https://avatars.githubusercontent.com/u/932156?u=0253600adee0250b25f0cca6681da25e839197b3&v=4>)](<https://github.com/squidfunk>) [![logfire](<https://avatars.githubusercontent.com/u/54740855?v=4>)](<https://github.com/logfire>) [![siemens](<https://avatars.githubusercontent.com/u/624020?v=4>)](<https://github.com/siemens>) [![github](<https://avatars.githubusercontent.com/u/9919?v=4>)](<https://github.com/github>) [![schlich](<https://avatars.githubusercontent.com/u/21191435?u=6f1240adb68f21614d809ae52d66509f46b1e877&v=4>)](<https://github.com/schlich>) [![strawberry-graphql](<https://avatars.githubusercontent.com/u/48071860?v=4>)](<https://github.com/strawberry-graphql>) [![willmcgugan](<https://avatars.githubusercontent.com/u/554369?u=1c943ad52c5b7eb8b04a217c69c1f43eeb7c915c&v=4>)](<https://github.com/willmcgugan>) [![medecau](<https://avatars.githubusercontent.com/u/59870?u=f9341c95adaba780828162fd4c7442357ecfcefa&v=4>)](<https://github.com/medecau>) [![okio-ai](<https://avatars.githubusercontent.com/u/126168518?v=4>)](<https://github.com/okio-ai>) [![laenan8466](<https://avatars.githubusercontent.com/u/21331242?v=4>)](<https://github.com/laenan8466>) [![OdinManiac](<https://avatars.githubusercontent.com/u/22727172?u=36ab20970f7f52ae8e7eb67b7fcf491fee01ac22&v=4>)](<https://github.com/OdinManiac>) [![cmclaughlin](<https://avatars.githubusercontent.com/u/1061109?u=ddf6eec0edd2d11c980f8c3aa96e3d044d4e0468&v=4>)](<https://github.com/cmclaughlin>) [![blaisep](<https://avatars.githubusercontent.com/u/254456?u=97d584b7c0a6faf583aa59975df4f993f671d121&v=4>)](<https://github.com/blaisep>) [![cdwilson](<https://avatars.githubusercontent.com/u/14631?v=4>)](<https://github.com/cdwilson>) [![Alphadelta14](<https://avatars.githubusercontent.com/u/480845?u=31105ab93bb57b93246c9f34a7cb5b7206cc3753&v=4>)](<https://github.com/Alphadelta14>) [![leodevian](<https://avatars.githubusercontent.com/u/167141781?v=4>)](<https://github.com/leodevian>) [![lovelydinosaur](<https://avatars.githubusercontent.com/u/647359?u=e576143c4bc15fc44c9bf42f04ff92f4fdc5955f&v=4>)](<https://github.com/lovelydinosaur>) [![wrath-codes](<https://avatars.githubusercontent.com/u/90050913?u=bef82e844613b6ccb314960aea632482e7726e80&v=4>)](<https://github.com/wrath-codes>) [![wu-vincent](<https://avatars.githubusercontent.com/u/8433134?u=6c5797ac4f8b471c720bdc5567ead61a29c4f4f6&v=4>)](<https://github.com/wu-vincent>) [![NyckelAI](<https://avatars.githubusercontent.com/u/78180924?v=4>)](<https://github.com/NyckelAI>) [![matankley](<https://avatars.githubusercontent.com/u/69151308?u=1e60a6427a3d3a3deb34b2f558c8baa42b1a8d68&v=4>)](<https://github.com/matankley>) [![axgkl](<https://avatars.githubusercontent.com/u/9989548?u=72369271dc6c959ac4b6fa433b12184a852a750f&v=4>)](<https://github.com/axgkl>) [![SuperCowPowers](<https://avatars.githubusercontent.com/u/6900187?v=4>)](<https://github.com/SuperCowPowers>) [![ipseitas](<https://avatars.githubusercontent.com/u/171422617?u=3d2af8f411cd195660140279be305d22b7980243&v=4>)](<https://github.com/ipseitas>) [![plotly](<https://avatars.githubusercontent.com/u/5997976?v=4>)](<https://github.com/plotly>) [![cs01](<https://avatars.githubusercontent.com/u/5715368?u=fa936e2b6e847041f343c83d2a7617c94ddc14c7&v=4>)](<https://github.com/cs01>) [![KC3ZVD](<https://avatars.githubusercontent.com/u/182820472?v=4>)](<https://github.com/KC3ZVD>) [![loopj](<https://avatars.githubusercontent.com/u/104009?u=da80977f49379090c2cc4fc906e8b2bae8442475&v=4>)](<https://github.com/loopj>) [![mmacy](<https://avatars.githubusercontent.com/u/13394541?u=249831ba65120ef578c4c94749a08830d4eece5e&v=4>)](<https://github.com/mmacy>) [![chrieke](<https://avatars.githubusercontent.com/u/12833517?u=83e50879588e6ee792bd4783cd12b89bbcbe2c0b&v=4>)](<https://github.com/chrieke>) [![squashed-migrations](<https://avatars.githubusercontent.com/u/78602249?v=4>)](<https://github.com/squashed-migrations>) [![patrick91](<https://avatars.githubusercontent.com/u/667029?u=e35958a75ac1f99c81b4bc99e22db8cd665ae7f0&v=4>)](<https://github.com/patrick91>) [![Investigamer](<https://avatars.githubusercontent.com/u/92750180?u=3fbd2ac0f30e2e27f36a02c82bc9b70594db5741&v=4>)](<https://github.com/Investigamer>) [![PGijsbers](<https://avatars.githubusercontent.com/u/15890747?u=196ad33413bb6ac3f04a1e0c51a3afd57ff625d1&v=4>)](<https://github.com/PGijsbers>) [![ma7dev](<https://avatars.githubusercontent.com/u/17136125?u=2612961eeb65d8d06125af49b27ee191a2c03d26&v=4>)](<https://github.com/ma7dev>) [![EvieePy](<https://avatars.githubusercontent.com/u/29671945?u=d4e0dbe6baacabc42d08c8d53a85b0ac0f15fb65&v=4>)](<https://github.com/EvieePy>) [![RafaelWO](<https://avatars.githubusercontent.com/u/38643099?u=56c676f024667ee416dc8b1cdf0c2611b9dc994f&v=4>)](<https://github.com/RafaelWO>) [![gamer-6969](<https://avatars.githubusercontent.com/u/78274246?v=4>)](<https://github.com/gamer-6969>) [![jonghwanhyeon](<https://avatars.githubusercontent.com/u/1588996?u=dc49a5d887be7132111b6ca3d847eff0c4c05e8a&v=4>)](<https://github.com/jonghwanhyeon>) [![karolzlot](<https://avatars.githubusercontent.com/u/11590960?v=4>)](<https://github.com/karolzlot>) [![KyleKing](<https://avatars.githubusercontent.com/u/3784339?u=59f8cc4f32bd1a7975775b985e3bee10bfc009d4&v=4>)](<https://github.com/KyleKing>) [![mqje](<https://avatars.githubusercontent.com/u/26004843?v=4>)](<https://github.com/mqje>) [![tarsil](<https://avatars.githubusercontent.com/u/11027931?u=854cfdb91508a0663fea4dfddefa31a451cac2aa&v=4>)](<https://github.com/tarsil>) [![Mai0313](<https://avatars.githubusercontent.com/u/21039366?u=289566de49000eb197676adebe4a8d49a3d2b29b&v=4>)](<https://github.com/Mai0313>) [![EdDanileyko](<https://avatars.githubusercontent.com/u/22099635?u=4adcc37fa34581a147ea00036201850ebf2a7ad6&v=4>)](<https://github.com/EdDanileyko>) [![yourkin](<https://avatars.githubusercontent.com/u/178984?u=b43a7e5f8818f7d9083d3b110118d9c27d48a794&v=4>)](<https://github.com/yourkin>) [![bskinn](<https://github.com/bskinn.png>)](<https://github.com/bskinn>) [![mega-jpg](<https://github.com/mega-jpg.png>)](<https://github.com/mega-jpg>) [![niccokunzmann](<https://github.com/niccokunzmann.png>)](<https://github.com/niccokunzmann>) [![vinogradovkonst](<https://github.com/vinogradovkonst.png>)](<https://github.com/vinogradovkonst>) [![ragingenby](<https://github.com/ragingenby.png>)](<https://github.com/ragingenby>) [![ozeranskii](<https://github.com/ozeranskii.png>)](<https://github.com/ozeranskii>) [![xerrion](<https://github.com/xerrion.png>)](<https://github.com/xerrion>) [![dabrowski-adam](<https://github.com/dabrowski-adam.png>)](<https://github.com/dabrowski-adam>) [![matias-ceau](<https://github.com/matias-ceau.png>)](<https://github.com/matias-ceau>) [![brittek](<https://github.com/brittek.png>)](<https://github.com/brittek>) [![carterperez-dev](<https://github.com/carterperez-dev.png>)](<https://github.com/carterperez-dev>) [![Kaveesha-Induwara](<https://avatars.githubusercontent.com/u/72741520?u=a96adc5e2a5b9b4b8800bb707f10ae5f2a9b7c4a&v=4>)](<https://github.com/Kaveesha-Induwara>)
+
+And 22 more private sponsors.
+
+*All my sponsors are displayed here. Their interest in this specific project may vary.*
+
+# API
+
+# griffe2md
+
+griffe2md package.
+
+Output API docs to Markdown using Griffe.
+
+Modules:
+
+- **`cli`** –
+
+  Deprecated. Import from `griffe2md` directly.
+- **`main`** –
+
+  Deprecated. Import from `griffe2md` directly.
+- **`rendering`** –
+
+  Deprecated. Import from `griffe2md` directly.
+
+Classes:
+
+- **`ConfigDict`** –
+
+  Configuration for griffe2md, griffe and mkdocstrings.
+- **`Order`** –
+
+  Enumeration for the possible members ordering.
+
+Functions:
+
+- **`do_any`** –
+
+  Check if at least one of the item in the sequence evaluates to true.
+- **`do_as_attributes_section`** –
+
+  Build an attributes section from a list of attributes.
+- **`do_as_classes_section`** –
+
+  Build a classes section from a list of classes.
+- **`do_as_functions_section`** –
+
+  Build a functions section from a list of functions.
+- **`do_as_modules_section`** –
+
+  Build a modules section from a list of modules.
+- **`do_filter_objects`** –
+
+  Filter a dictionary of objects based on their docstrings.
+- **`do_format_attribute`** –
+
+  Format an attribute using Black.
+- **`do_format_code`** –
+
+  Format code using Black.
+- **`do_format_signature`** –
+
+  Format a signature using Black.
+- **`do_heading`** –
+
+  Render a Markdown heading.
+- **`do_order_members`** –
+
+  Order members given an ordering method.
+- **`do_split_path`** –
+
+  Split object paths for building cross-references.
+- **`from_private_package`** –
+
+  Tell if an alias points to an object coming from a corresponding private package.
+- **`get_parser`** –
+
+  Return the CLI argument parser.
+- **`load_config`** –
+
+  Load the configuration if config file or config entry in pyproject.toml exists.
+- **`prepare_context`** –
+
+  Prepare Jinja context.
+- **`prepare_env`** –
+
+  Prepare Jinja environment.
+- **`render_object_docs`** –
+
+  Render docs for a given object.
+- **`render_package_docs`** –
+
+  Render docs for a given package.
+- **`write_package_docs`** –
+
+  Write docs for a given package to a file or stdout.
+
+Attributes:
+
+- **`CONFIG_FILE_PATHS`** –
+
+  Paths to default configuration files.
+- **`default_config`** (`ConfigDict`) –
+
+  Default configuration values.
+- **`order_map`** –
+
+  Order mapping for sorting objects.
+
+## CONFIG\_FILE\_PATHS
+
+```
+CONFIG_FILE_PATHS = (
+    Path(".config/griffe2md.toml"),
+    Path("config/griffe2md.toml"),
+    Path("pyproject.toml"),
+)
+```
+
+Paths to default configuration files.
+
+## default\_config
+
+```
+default_config: ConfigDict = {
+    "docstring_style": "google",
+    "docstring_options": {"ignore_init_summary": True},
+    "show_root_heading": True,
+    "show_root_full_path": True,
+    "show_root_members_full_path": True,
+    "show_object_full_path": True,
+    "show_category_heading": False,
+    "show_if_no_docstring": True,
+    "show_signature": True,
+    "show_signature_annotations": False,
+    "signature_crossrefs": False,
+    "separate_signature": True,
+    "line_length": 80,
+    "merge_init_into_class": True,
+    "show_docstring_attributes": True,
+    "show_docstring_description": True,
+    "show_docstring_examples": True,
+    "show_docstring_other_parameters": True,
+    "show_docstring_parameters": True,
+    "show_docstring_raises": True,
+    "show_docstring_receives": True,
+    "show_docstring_returns": True,
+    "show_docstring_warns": True,
+    "show_docstring_yields": True,
+    "show_bases": True,
+    "show_submodules": True,
+    "group_by_category": False,
+    "heading_level": 2,
+    "members_order": "alphabetical",
+    "docstring_section_style": "list",
+    "members": None,
+    "inherited_members": True,
+    "filters": ["!^_"],
+    "annotations_path": "brief",
+    "preload_modules": None,
+    "load_external_modules": False,
+    "allow_inspection": True,
+    "force_inspection": False,
+    "summary": True,
+    "show_docstring_classes": True,
+    "show_docstring_functions": True,
+    "show_docstring_modules": True,
+    "extensions": [],
+    "search_paths": [],
+}
+```
+
+Default configuration values.
+
+## order\_map
+
+```
+order_map = {
+    Order.alphabetical.value: _sort_key_alphabetical,
+    Order.source.value: _sort_key_source,
+}
+```
+
+Order mapping for sorting objects.
+
+## ConfigDict
+
+Bases: `TypedDict`
+
+Configuration for griffe2md, griffe and mkdocstrings.
+
+Attributes:
+
+- **`allow_inspection`** (`bool`) –
+
+  Allow using introspection on modules for which sources aren't available (compiled modules, etc.).
+- **`annotations_path`** (`Literal['brief', 'source', 'full']`) –
+
+  The verbosity for annotations path: `brief` (recommended), `source` (as written in the source), or `full`.
+- **`docstring_options`** (`DocstringOptions`) –
+
+  Docstring options understood by Griffe. See [docstring parsers](<https://mkdocstrings.github.io/griffe/reference/docstrings/>).
+- **`docstring_section_style`** (`Literal['list', 'table']`) –
+
+  The style used to render docstring sections.
+- **`docstring_style`** (`Literal['google', 'numpy', 'sphinx', 'auto'] | None`) –
+
+  The style in which docstrings are written: `auto`, `google`, `numpy`, `sphinx`, or `None`.
+- **`extensions`** (`list[LoadableExtensionType]`) –
+
+  A list of Griffe extensions to load.
+- **`filters`** (`list[str] | list[tuple[Pattern[str], bool]]`) –
+
+  A list of filters.
+- **`force_inspection`** (`bool`) –
+
+  Force using introspection on modules even if sources are available.
+- **`group_by_category`** (`bool`) –
+
+  Group the object's children by categories: attributes, classes, functions, and modules.
+- **`heading_level`** (`int`) –
+
+  The initial heading level to use.
+- **`inherited_members`** (`bool | list[str]`) –
+
+  A boolean, or an explicit list of inherited members to render.
+- **`line_length`** (`int`) –
+
+  Maximum line length when formatting code/signatures.
+- **`load_external_modules`** (`bool`) –
+
+  Whether to always load external modules/packages.
+- **`mdformat_extensions`** (`list[str]`) –
+
+  A list of mdformat extensions to enable when formatting Markdown output.
+- **`members`** (`list[str] | bool | None`) –
+
+  A boolean, or an explicit list of members to render.
+- **`members_order`** (`Literal['alphabetical', 'source']`) –
+
+  The members ordering to use.
+- **`merge_init_into_class`** (`bool`) –
+
+  Whether to merge the `__init__` method into the class' signature and docstring.
+- **`preload_modules`** (`list[str] | None`) –
+
+  Pre-load modules that are not specified directly in autodoc instructions (`identifier`).
+- **`search_paths`** (`list[str]`) –
+
+  A list of paths to search packages into.
+- **`separate_signature`** (`bool`) –
+
+  Whether to put the whole signature in a code block below the heading.
+- **`show_bases`** (`bool`) –
+
+  Show the base classes of a class.
+- **`show_category_heading`** (`bool`) –
+
+  When grouped by categories, show a heading for each category.
+- **`show_docstring_attributes`** (`bool`) –
+
+  Whether to display the 'Attributes' section in the object's docstring.
+- **`show_docstring_classes`** (`bool`) –
+
+  Whether to display the 'Classes' section in the object's docstring.
+- **`show_docstring_description`** (`bool`) –
+
+  Whether to display the textual block (including admonitions) in the object's docstring.
+- **`show_docstring_examples`** (`bool`) –
+
+  Whether to display the 'Examples' section in the object's docstring.
+- **`show_docstring_functions`** (`bool`) –
+
+  Whether to display the 'Functions' section in the object's docstring.
+- **`show_docstring_modules`** (`bool`) –
+
+  Whether to display the 'Modules' section in the object's docstring.
+- **`show_docstring_other_parameters`** (`bool`) –
+
+  Whether to display the 'Other Parameters' section in the object's docstring.
+- **`show_docstring_parameters`** (`bool`) –
+
+  Whether to display the 'Parameters' section in the object's docstring.
+- **`show_docstring_raises`** (`bool`) –
+
+  Whether to display the 'Raises' section in the object's docstring.
+- **`show_docstring_receives`** (`bool`) –
+
+  Whether to display the 'Receives' section in the object's docstring.
+- **`show_docstring_returns`** (`bool`) –
+
+  Whether to display the 'Returns' section in the object's docstring.
+- **`show_docstring_warns`** (`bool`) –
+
+  Whether to display the 'Warns' section in the object's docstring.
+- **`show_docstring_yields`** (`bool`) –
+
+  Whether to display the 'Yields' section in the object's docstring.
+- **`show_if_no_docstring`** (`bool`) –
+
+  Show the object heading even if it has no docstring or children with docstrings.
+- **`show_object_full_path`** (`bool`) –
+
+  Show the full Python path of every object.
+- **`show_root_full_path`** (`bool`) –
+
+  Show the full Python path for the root object heading.
+- **`show_root_heading`** (`bool`) –
+
+  Show the heading of the object at the root of the documentation tree.
+- **`show_root_members_full_path`** (`bool`) –
+
+  Show the full Python path of the root members.
+- **`show_signature`** (`bool`) –
+
+  Show methods and functions signatures.
+- **`show_signature_annotations`** (`bool`) –
+
+  Show the type annotations in methods and functions signatures.
+- **`show_submodules`** (`bool`) –
+
+  When rendering a module, show its submodules recursively.
+- **`signature_crossrefs`** (`bool`) –
+
+  Whether to render cross-references for type annotations in signatures.
+- **`summary`** (`bool | dict`) –
+
+  Whether to render summaries of modules, classes, functions (methods) and attributes.
+
+### allow\_inspection
+
+```
+allow_inspection: bool
+```
+
+Allow using introspection on modules for which sources aren't available (compiled modules, etc.).
+
+### annotations\_path
+
+```
+annotations_path: Literal['brief', 'source', 'full']
+```
+
+The verbosity for annotations path: `brief` (recommended), `source` (as written in the source), or `full`.
+
+### docstring\_options
+
+```
+docstring_options: DocstringOptions
+```
+
+Docstring options understood by Griffe. See [docstring parsers](<https://mkdocstrings.github.io/griffe/reference/docstrings/>).
+
+### docstring\_section\_style
+
+```
+docstring_section_style: Literal['list', 'table']
+```
+
+The style used to render docstring sections.
+
+### docstring\_style
+
+```
+docstring_style: (
+    Literal["google", "numpy", "sphinx", "auto"] | None
+)
+```
+
+The style in which docstrings are written: `auto`, `google`, `numpy`, `sphinx`, or `None`.
+
+### extensions
+
+```
+extensions: list[LoadableExtensionType]
+```
+
+A list of Griffe extensions to load.
+
+### filters
+
+```
+filters: list[str] | list[tuple[Pattern[str], bool]]
+```
+
+A list of filters.
+
+A filter starting with `!` will exclude matching objects instead of including them. The `members` option takes precedence over `filters` (filters will still be applied recursively to lower members in the hierarchy).
+
+### force\_inspection
+
+```
+force_inspection: bool
+```
+
+Force using introspection on modules even if sources are available.
+
+### group\_by\_category
+
+```
+group_by_category: bool
+```
+
+Group the object's children by categories: attributes, classes, functions, and modules.
+
+### heading\_level
+
+```
+heading_level: int
+```
+
+The initial heading level to use.
+
+### inherited\_members
+
+```
+inherited_members: bool | list[str]
+```
+
+A boolean, or an explicit list of inherited members to render.
+
+If true, select all inherited members, which can then be filtered with `members`. If false or empty list, do not select any inherited member.
+
+### line\_length
+
+```
+line_length: int
+```
+
+Maximum line length when formatting code/signatures.
+
+### load\_external\_modules
+
+```
+load_external_modules: bool
+```
+
+Whether to always load external modules/packages.
+
+### mdformat\_extensions
+
+```
+mdformat_extensions: list[str]
+```
+
+A list of mdformat extensions to enable when formatting Markdown output.
+
+For example, `["tables"]` to enable the `mdformat-tables` extension, which properly handles escaped pipes in table cells. Users are responsible for installing such extensions in the environment.
+
+### members
+
+```
+members: list[str] | bool | None
+```
+
+A boolean, or an explicit list of members to render.
+
+If true, select all members without further filtering. If false or empty list, do not render members. If none, select all members and apply further filtering with filters and docstrings.
+
+### members\_order
+
+```
+members_order: Literal['alphabetical', 'source']
+```
+
+The members ordering to use.
+
+- `alphabetical`: order members alphabetically;
+- `source`: order members as they appear in the source file.
+
+### merge\_init\_into\_class
+
+```
+merge_init_into_class: bool
+```
+
+Whether to merge the `__init__` method into the class' signature and docstring.
+
+### preload\_modules
+
+```
+preload_modules: list[str] | None
+```
+
+Pre-load modules that are not specified directly in autodoc instructions (`identifier`).
+
+It is useful when you want to render documentation for a particular member of an object, and this member is imported from another package than its parent.
+
+For an imported member to be rendered, you need to add it to the `__all__` attribute of the importing module.
+
+The modules must be listed as an array of strings.
+
+### search\_paths
+
+```
+search_paths: list[str]
+```
+
+A list of paths to search packages into.
+
+### separate\_signature
+
+```
+separate_signature: bool
+```
+
+Whether to put the whole signature in a code block below the heading.
+
+If Black or Ruff are installed, the signature is also formatted using them.
+
+### show\_bases
+
+```
+show_bases: bool
+```
+
+Show the base classes of a class.
+
+### show\_category\_heading
+
+```
+show_category_heading: bool
+```
+
+When grouped by categories, show a heading for each category.
+
+### show\_docstring\_attributes
+
+```
+show_docstring_attributes: bool
+```
+
+Whether to display the 'Attributes' section in the object's docstring.
+
+### show\_docstring\_classes
+
+```
+show_docstring_classes: bool
+```
+
+Whether to display the 'Classes' section in the object's docstring.
+
+### show\_docstring\_description
+
+```
+show_docstring_description: bool
+```
+
+Whether to display the textual block (including admonitions) in the object's docstring.
+
+### show\_docstring\_examples
+
+```
+show_docstring_examples: bool
+```
+
+Whether to display the 'Examples' section in the object's docstring.
+
+### show\_docstring\_functions
+
+```
+show_docstring_functions: bool
+```
+
+Whether to display the 'Functions' section in the object's docstring.
+
+### show\_docstring\_modules
+
+```
+show_docstring_modules: bool
+```
+
+Whether to display the 'Modules' section in the object's docstring.
+
+### show\_docstring\_other\_parameters
+
+```
+show_docstring_other_parameters: bool
+```
+
+Whether to display the 'Other Parameters' section in the object's docstring.
+
+### show\_docstring\_parameters
+
+```
+show_docstring_parameters: bool
+```
+
+Whether to display the 'Parameters' section in the object's docstring.
+
+### show\_docstring\_raises
+
+```
+show_docstring_raises: bool
+```
+
+Whether to display the 'Raises' section in the object's docstring.
+
+### show\_docstring\_receives
+
+```
+show_docstring_receives: bool
+```
+
+Whether to display the 'Receives' section in the object's docstring.
+
+### show\_docstring\_returns
+
+```
+show_docstring_returns: bool
+```
+
+Whether to display the 'Returns' section in the object's docstring.
+
+### show\_docstring\_warns
+
+```
+show_docstring_warns: bool
+```
+
+Whether to display the 'Warns' section in the object's docstring.
+
+### show\_docstring\_yields
+
+```
+show_docstring_yields: bool
+```
+
+Whether to display the 'Yields' section in the object's docstring.
+
+### show\_if\_no\_docstring
+
+```
+show_if_no_docstring: bool
+```
+
+Show the object heading even if it has no docstring or children with docstrings.
+
+### show\_object\_full\_path
+
+```
+show_object_full_path: bool
+```
+
+Show the full Python path of every object.
+
+### show\_root\_full\_path
+
+```
+show_root_full_path: bool
+```
+
+Show the full Python path for the root object heading.
+
+### show\_root\_heading
+
+```
+show_root_heading: bool
+```
+
+Show the heading of the object at the root of the documentation tree.
+
+The root object is the object referenced by the identifier after `:::`.
+
+### show\_root\_members\_full\_path
+
+```
+show_root_members_full_path: bool
+```
+
+Show the full Python path of the root members.
+
+### show\_signature
+
+```
+show_signature: bool
+```
+
+Show methods and functions signatures.
+
+### show\_signature\_annotations
+
+```
+show_signature_annotations: bool
+```
+
+Show the type annotations in methods and functions signatures.
+
+### show\_submodules
+
+```
+show_submodules: bool
+```
+
+When rendering a module, show its submodules recursively.
+
+### signature\_crossrefs
+
+```
+signature_crossrefs: bool
+```
+
+Whether to render cross-references for type annotations in signatures.
+
+### summary
+
+```
+summary: bool | dict
+```
+
+Whether to render summaries of modules, classes, functions (methods) and attributes.
+
+## Order
+
+Bases: `StrEnum`
+
+Enumeration for the possible members ordering.
+
+Attributes:
+
+- **`alphabetical`** –
+
+  Alphabetical order.
+- **`source`** –
+
+  Source code order.
+
+### alphabetical
+
+```
+alphabetical = 'alphabetical'
+```
+
+Alphabetical order.
+
+### source
+
+```
+source = 'source'
+```
+
+Source code order.
+
+## do\_any
+
+```
+do_any(seq: Sequence, attribute: str | None = None) -> bool
+```
+
+Check if at least one of the item in the sequence evaluates to true.
+
+The `any` builtin as a filter for Jinja templates.
+
+Parameters:
+
+- ### **`seq`**
+
+  (`Sequence`) –
+
+  An iterable object.
+- ### **`attribute`**
+
+  (`str | None`, default: `None` ) –
+
+  The attribute name to use on each object of the iterable.
+
+Returns:
+
+- `bool` –
+
+  A boolean telling if any object of the iterable evaluated to True.
+
+## do\_as\_attributes\_section
+
+```
+do_as_attributes_section(
+    attributes: Sequence[Attribute],
+    *,
+    check_public: bool = True,
+) -> DocstringSectionAttributes
+```
+
+Build an attributes section from a list of attributes.
+
+Parameters:
+
+- ### **`attributes`**
+
+  (`Sequence[Attribute]`) –
+
+  The attributes to build the section from.
+- ### **`check_public`**
+
+  (`bool`, default: `True` ) –
+
+  Whether to check if the attribute is public.
+
+Returns:
+
+- `DocstringSectionAttributes` –
+
+  An attributes docstring section.
+
+## do\_as\_classes\_section
+
+```
+do_as_classes_section(
+    classes: Sequence[Class], *, check_public: bool = True
+) -> DocstringSectionClasses
+```
+
+Build a classes section from a list of classes.
+
+Parameters:
+
+- ### **`classes`**
+
+  (`Sequence[Class]`) –
+
+  The classes to build the section from.
+- ### **`check_public`**
+
+  (`bool`, default: `True` ) –
+
+  Whether to check if the class is public.
+
+Returns:
+
+- `DocstringSectionClasses` –
+
+  A classes docstring section.
+
+## do\_as\_functions\_section
+
+```
+do_as_functions_section(
+    functions: Sequence[Function],
+    *,
+    check_public: bool = True,
+) -> DocstringSectionFunctions
+```
+
+Build a functions section from a list of functions.
+
+Parameters:
+
+- ### **`functions`**
+
+  (`Sequence[Function]`) –
+
+  The functions to build the section from.
+- ### **`check_public`**
+
+  (`bool`, default: `True` ) –
+
+  Whether to check if the function is public.
+
+Returns:
+
+- `DocstringSectionFunctions` –
+
+  A functions docstring section.
+
+## do\_as\_modules\_section
+
+```
+do_as_modules_section(
+    modules: Sequence[Module], *, check_public: bool = True
+) -> DocstringSectionModules
+```
+
+Build a modules section from a list of modules.
+
+Parameters:
+
+- ### **`modules`**
+
+  (`Sequence[Module]`) –
+
+  The modules to build the section from.
+- ### **`check_public`**
+
+  (`bool`, default: `True` ) –
+
+  Whether to check if the module is public.
+
+Returns:
+
+- `DocstringSectionModules` –
+
+  A modules docstring section.
+
+## do\_filter\_objects
+
+```
+do_filter_objects(
+    objects_dictionary: dict[str, Object | Alias],
+    *,
+    filters: Sequence[tuple[Pattern, bool]] | None = None,
+    members_list: bool | list[str] | None = None,
+    inherited_members: bool | list[str] = False,
+    keep_no_docstrings: bool = True,
+) -> list[Object | Alias]
+```
+
+Filter a dictionary of objects based on their docstrings.
+
+Parameters:
+
+- ### **`objects_dictionary`**
+
+  (`dict[str, Object | Alias]`) –
+
+  The dictionary of objects.
+- ### **`filters`**
+
+  (`Sequence[tuple[Pattern, bool]] | None`, default: `None` ) –
+
+  Filters to apply, based on members' names. Each element is a tuple: a pattern, and a boolean indicating whether to reject the object if the pattern matches.
+- ### **`members_list`**
+
+  (`bool | list[str] | None`, default: `None` ) –
+
+  An optional, explicit list of members to keep. When given and empty, return an empty list. When given and not empty, ignore filters and docstrings presence/absence.
+- ### **`inherited_members`**
+
+  (`bool | list[str]`, default: `False` ) –
+
+  Whether to keep inherited members or exclude them.
+- ### **`keep_no_docstrings`**
+
+  (`bool`, default: `True` ) –
+
+  Whether to keep objects with no/empty docstrings (recursive check).
+
+Returns:
+
+- `list[Object | Alias]` –
+
+  A list of objects.
+
+## do\_format\_attribute
+
+```
+do_format_attribute(
+    context: Context,
+    attribute_path: Markup,
+    attribute: Attribute,
+    line_length: int,
+    *,
+    crossrefs: bool = False,
+) -> str
+```
+
+Format an attribute using Black.
+
+Parameters:
+
+- ### **`context`**
+
+  (`Context`) –
+
+  Jinja context, passed automatically.
+- ### **`attribute_path`**
+
+  (`Markup`) –
+
+  The path of the callable we render the signature of.
+- ### **`attribute`**
+
+  (`Attribute`) –
+
+  The attribute we render the signature of.
+- ### **`line_length`**
+
+  (`int`) –
+
+  The line length to give to Black.
+- ### **`crossrefs`**
+
+  (`bool`, default: `False` ) –
+
+  Whether to cross-reference types in the signature.
+
+Returns:
+
+- `str` –
+
+  The same code, formatted.
+
+## do\_format\_code
+
+```
+do_format_code(code: str, line_length: int) -> str
+```
+
+Format code using Black.
+
+Parameters:
+
+- ### **`code`**
+
+  (`str`) –
+
+  The code to format.
+- ### **`line_length`**
+
+  (`int`) –
+
+  The line length to give to Black.
+
+Returns:
+
+- `str` –
+
+  The same code, formatted.
+
+## do\_format\_signature
+
+```
+do_format_signature(
+    context: Context,
+    callable_path: Markup,
+    function: Function,
+    line_length: int,
+    *,
+    annotations: bool | None = None,
+    crossrefs: bool = False,
+) -> str
+```
+
+Format a signature using Black.
+
+Parameters:
+
+- ### **`context`**
+
+  (`Context`) –
+
+  Jinja context, passed automatically.
+- ### **`callable_path`**
+
+  (`Markup`) –
+
+  The path of the callable we render the signature of.
+- ### **`function`**
+
+  (`Function`) –
+
+  The function we render the signature of.
+- ### **`line_length`**
+
+  (`int`) –
+
+  The line length to give to Black.
+- ### **`annotations`**
+
+  (`bool | None`, default: `None` ) –
+
+  Whether to show type annotations.
+- ### **`crossrefs`**
+
+  (`bool`, default: `False` ) –
+
+  Whether to cross-reference types in the signature.
+
+Returns:
+
+- `str` –
+
+  The same code, formatted.
+
+## do\_heading
+
+```
+do_heading(content: str, heading_level: int) -> str
+```
+
+Render a Markdown heading.
+
+## do\_order\_members
+
+```
+do_order_members(
+    members: Sequence[Object | Alias],
+    order: Order,
+    members_list: bool | list[str] | None,
+) -> Sequence[Object | Alias]
+```
+
+Order members given an ordering method.
+
+Parameters:
+
+- ### **`members`**
+
+  (`Sequence[Object | Alias]`) –
+
+  The members to order.
+- ### **`order`**
+
+  (`Order`) –
+
+  The ordering method.
+- ### **`members_list`**
+
+  (`bool | list[str] | None`) –
+
+  An optional member list (manual ordering).
+
+Returns:
+
+- `Sequence[Object | Alias]` –
+
+  The same members, ordered.
+
+## do\_split\_path
+
+```
+do_split_path(
+    path: str, full_path: str
+) -> list[tuple[str, str]]
+```
+
+Split object paths for building cross-references.
+
+Parameters:
+
+- ### **`path`**
+
+  (`str`) –
+
+  The path to split.
+
+Returns:
+
+- `list[tuple[str, str]]` –
+
+  A list of pairs (title, full path).
+
+## from\_private\_package
+
+```
+from_private_package(obj: Object | Alias) -> bool
+```
+
+Tell if an alias points to an object coming from a corresponding private package.
+
+For example, return true for an alias in package `ast` pointing at an object in package `_ast`.
+
+Parameters:
+
+- ### **`obj`**
+
+  (`Object | Alias`) –
+
+  The object (alias) to check.
+
+Returns:
+
+- `bool` –
+
+  True or false.
+
+## get\_parser
+
+```
+get_parser() -> ArgumentParser
+```
+
+Return the CLI argument parser.
+
+Returns:
+
+- `ArgumentParser` –
+
+  An argparse parser.
+
+## load\_config
+
+```
+load_config() -> ConfigDict | None
+```
+
+Load the configuration if config file or config entry in pyproject.toml exists.
+
+If neither config file was found or pyproject.toml file doesn't have a `[tool.griffe2md]` section, None is returned.
+
+## prepare\_context
+
+```
+prepare_context(
+    obj: Object, config: ConfigDict | None = None
+) -> dict
+```
+
+Prepare Jinja context.
+
+Parameters:
+
+- ### **`obj`**
+
+  (`Object`) –
+
+  A Griffe object.
+- ### **`config`**
+
+  (`ConfigDict | None`, default: `None` ) –
+
+  The configuration options.
+
+Returns:
+
+- `dict` –
+
+  The Jinja context.
+
+## prepare\_env
+
+```
+prepare_env(env: Environment | None = None) -> Environment
+```
+
+Prepare Jinja environment.
+
+Parameters:
+
+- ### **`env`**
+
+  (`Environment | None`, default: `None` ) –
+
+  A Jinja environment.
+
+Returns:
+
+- `Environment` –
+
+  The Jinja environment.
+
+## render\_object\_docs
+
+```
+render_object_docs(
+    obj: Object,
+    config: ConfigDict | None = None,
+    *,
+    format_md: bool = False,
+) -> str
+```
+
+Render docs for a given object.
+
+Parameters:
+
+- ### **`obj`**
+
+  (`Object`) –
+
+  The Griffe object to render docs for.
+- ### **`config`**
+
+  (`ConfigDict | None`, default: `None` ) –
+
+  The rendering configuration.
+- ### **`format_md`**
+
+  (`bool`, default: `False` ) –
+
+  Whether to format the resulting Markdown.
+
+> [!WARNING]
+>
+> When using this function programmatically, options such as `docstring_style` and `docstring_options` must be passed to the Griffe loader so that they are correctly set when loading data. Check [`griffe.GriffeLoader`](<https://mkdocstrings.github.io/griffe/reference/api/loaders/#griffe.GriffeLoader>) for more information.
+
+Returns:
+
+- `str` –
+
+  Markdown.
+
+## render\_package\_docs
+
+```
+render_package_docs(
+    package: str,
+    config: ConfigDict | None = None,
+    *,
+    format_md: bool = False,
+) -> str
+```
+
+Render docs for a given package.
+
+Parameters:
+
+- ### **`package`**
+
+  (`str`) –
+
+  The package (name) to render docs for.
+- ### **`config`**
+
+  (`ConfigDict | None`, default: `None` ) –
+
+  The rendering configuration.
+- ### **`format_md`**
+
+  (`bool`, default: `False` ) –
+
+  Whether to format the resulting Markdown.
+
+Returns:
+
+- `str` –
+
+  Markdown.
+
+## write\_package\_docs
+
+```
+write_package_docs(
+    package: str,
+    config: ConfigDict | None = None,
+    output: IO | str | None = None,
+    *,
+    format_md: bool = False,
+) -> None
+```
+
+Write docs for a given package to a file or stdout.
+
+Parameters:
+
+- ### **`package`**
+
+  (`str`) –
+
+  The package to render docs for.
+- ### **`config`**
+
+  (`ConfigDict | None`, default: `None` ) –
+
+  The rendering configuration.
+- ### **`output`**
+
+  (`IO | str | None`, default: `None` ) –
+
+  The file to write to.
+- ### **`format_md`**
+
+  (`bool`, default: `False` ) –
+
+  Whether to format the resulting Markdown.

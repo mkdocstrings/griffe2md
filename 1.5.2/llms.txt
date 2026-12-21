@@ -1,0 +1,11 @@
+# griffe2md
+
+> Output API docs to Markdown using Griffe.
+
+## Usage
+
+- [Overview](<https://mkdocstrings.github.io/griffe2md/1.5.2/index.md>)
+
+## API
+
+- [API reference](<https://mkdocstrings.github.io/griffe2md/1.5.2/reference/api/index.md>)
