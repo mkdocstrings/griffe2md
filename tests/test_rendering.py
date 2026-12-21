@@ -17,9 +17,39 @@
 # OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 import griffe
+import pytest
 from inline_snapshot import snapshot
 
 from griffe2md import render_object_docs
+
+
+@pytest.mark.parametrize("separate_signature", [True, False])
+@pytest.mark.parametrize(
+    ("signature", "expected_signature"),
+    [
+        ("(a: int, b, c: str, d) -> None", "(a: int, b, c: str, d) -> None"),
+        (
+            "(a: int, b, /, c: str, d=0, *args, e: bool, f=False, **kwargs) -> None",
+            "(a: int, b, /, c: str, d = 0, *args, e: bool, f = False, **kwargs) -> None",
+        ),
+    ],
+)
+def test_unannotated_parameters_remain_unannotated(
+    signature: str,
+    expected_signature: str,
+    separate_signature: bool,
+) -> None:
+    # Mix annotated and unannotated parameters, including different parameter kinds.
+    with griffe.temporary_visited_module(f"def example{signature}:\n    pass\n") as module:
+        function = module["example"]
+
+        rendered = render_object_docs(
+            function,
+            config={"show_signature_annotations": True, "separate_signature": separate_signature},
+        )
+
+    # Every parameter must keep its own annotation while separators and defaults remain intact.
+    assert f"example{expected_signature}" in rendered
 
 
 def test_mdformat_extensions() -> None:

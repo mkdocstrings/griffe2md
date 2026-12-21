@@ -29,6 +29,7 @@
 {%- endif -%}
 {%- endif -%}
 
+{%- set ns.annotation = "" -%}
 {%- if config.show_signature_annotations and parameter.annotation is not none -%}
 {%- if config.separate_signature and config.signature_crossrefs -%}
 {%- with expression = parameter.annotation -%}
