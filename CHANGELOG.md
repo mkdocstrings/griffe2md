@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [1.5.2](https://github.com/mkdocstrings/griffe2md/releases/tag/1.5.2) - 2026-12-21
+
+<small>[Compare with 1.5.1](https://github.com/mkdocstrings/griffe2md/compare/1.5.1...1.5.2)</small>
+
+### Bug Fixes
+
+- Fix annotation leaking into next parameter ([14ab4bf](https://github.com/mkdocstrings/griffe2md/commit/14ab4bf58b7355ab8a84e11293ece569a1e9b5da) by Timothée Mazzucotelli). [Issue-30](https://github.com/mkdocstrings/griffe2md/issues/30)
+
 ## [1.5.1](https://github.com/mkdocstrings/griffe2md/releases/tag/1.5.1) - 2026-10-06
 
 <small>[Compare with 1.5.0](https://github.com/mkdocstrings/griffe2md/compare/1.5.0...1.5.1)</small>
